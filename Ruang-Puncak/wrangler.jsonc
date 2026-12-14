@@ -1,5 +1,5 @@
 {
-  "name": "ruang-puncak",
+"name": "puncakbogor",
   "main": "worker.js",
   "compatibility_date": "2026-12-01",
   "preview_urls": false,
@@ -7,7 +7,7 @@
   "d1_databases": [{
     "binding": "DB",
     "database_name": "ruang-puncak",
-    "database_id": "00000000-0000-0000-0000-000000000000",
+    "database_id": "1d35d794-3fa8-4674-80f4-ad40956cae3c",
     "migrations_dir": "migrations"
   }]
 }
